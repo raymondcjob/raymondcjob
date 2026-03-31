@@ -1,6 +1,6 @@
 # Raymond Chau
 
-C# Software Developer focused on API development, system design, and automation.
+C# Software Developer focused on API development, system design, automation, and gameplay systems.
 
 ## Projects
 
@@ -18,8 +18,18 @@ C# Software Developer focused on API development, system design, and automation.
 - API testing and validation
 - Focus on reliability and quality control
 
+### Game Development (Unity)
+- Developed gameplay systems using Unity (2D) and C#
+- Focus on grid-based mechanics, interaction logic, and system behavior
+- Emphasis on clean structure and maintainable code
+
 ## Skills
 - C#, .NET
 - REST API, JSON
 - Testing & debugging
 - System design fundamentals
+
+## Additional Skills
+- Unity (C#)
+- Gameplay systems & logic
+- Problem-solving for interactive applications
