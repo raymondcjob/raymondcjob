@@ -19,9 +19,10 @@ C# Software Developer focused on API development, system design, automation, and
 - Focus on reliability and quality control
 
 ### Game Development (Unity)
-- Developed gameplay systems using Unity (2D) and C#
+- Developing gameplay systems using Unity (2D) and C#
 - Focus on grid-based mechanics, interaction logic, and system behavior
 - Emphasis on clean structure and maintainable code
+- Project in progress, not yet published
 
 ## Skills
 - C#, .NET
